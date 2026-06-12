@@ -1,0 +1,13 @@
+{
+  "name": "events360-guest-video-upload-edge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bunny Edge Script: signed guest video uploads to Bunny Storage for events360",
+  "type": "module",
+  "scripts": {
+    "start": "bunny edge run index.ts"
+  },
+  "dependencies": {
+    "@bunny.net/edgescript-sdk": "^0.12.0"
+  }
+}
